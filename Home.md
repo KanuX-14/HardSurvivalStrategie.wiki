@@ -5,7 +5,7 @@ HardSurvivalStrategie is a datapack focused in the most realistic experience, us
 With this wiki, you will be able to get the things done.
 All the information that you need is here.
 
-If you are new, checkout the [https://github.com/KanuX-14/HardSurvivalStrategie/wiki/Getting-Started](starter guide).
+If you are new, checkout the ![https://github.com/KanuX-14/HardSurvivalStrategie/wiki/Getting-Started](starter guide).
 
 
 
