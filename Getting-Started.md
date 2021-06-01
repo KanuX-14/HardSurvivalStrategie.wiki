@@ -137,5 +137,21 @@ Get yourself a **hammer** because it's very useful.
 
 · Hammer can also be used to get your _benches_ and _furnaces_.
 
+![](https://raw.githubusercontent.com/KanuX-14/HardSurvivalStrategie/master/.media/Tutorial_21.png)
 
-## 
+## Chain to armour ##
+![](https://raw.githubusercontent.com/KanuX-14/HardSurvivalStrategie/master/.media/Tutorial_22.png)
+
+The best quick start armour you get from **chains**!
+
+Craft **24 chains** to make a full armour.
+
+## Store your items ##
+![](https://raw.githubusercontent.com/KanuX-14/HardSurvivalStrategie/master/.media/Tutorial_23.png)
+
+The **chest** is inevitable. Get your **planks** and some **iron ingots** to make a **chest**.
+
+## End of chapter 1 ##
+![](https://raw.githubusercontent.com/KanuX-14/HardSurvivalStrategie/master/.media/EndTutorial.png)
+
+Now it's up to you to make your own path.
