@@ -1,3 +1,0 @@
-## Crafting Recipes ##
-
-...
