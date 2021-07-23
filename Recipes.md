@@ -79,8 +79,11 @@
 ## Workbench ##
 
 ### Barrel ###
+![](https://github.com/KanuX-14/HardSurvivalStrategie/blob/master/.media/media/barrel.gif)
 ### Boat Paddle ###
+![](https://github.com/KanuX-14/HardSurvivalStrategie/blob/master/.media/media/boat_paddle.gif)
 ### Chest ###
+![](https://github.com/KanuX-14/HardSurvivalStrategie/blob/master/.media/media/chest.gif)
 ### Cobalt Axe ###
 ### Cobalt Boots ###
 ### Cobalt Chestplate ###
@@ -92,12 +95,18 @@
 ### Cobalt Shovel ###
 ### Cobalt Sword ###
 ### Digger ###
+![](https://github.com/KanuX-14/HardSurvivalStrategie/blob/master/.media/media/digger.gif)
 ### Electronic Circuit ###
 ### Flint Knife ###
+![](https://github.com/KanuX-14/HardSurvivalStrategie/blob/master/.media/media/flint_knife.gif)
 ### Hatchet ###
+![](https://github.com/KanuX-14/HardSurvivalStrategie/blob/master/.media/media/hatchet.gif)
 ### Hammer ###
+![](https://github.com/KanuX-14/HardSurvivalStrategie/blob/master/.media/media/hammer.gif)
 ### Hardened Stick ###
+![](https://github.com/KanuX-14/HardSurvivalStrategie/blob/master/.media/media/hardened_stick.gif)
 ### Improvised Pickaxe ###
+![](https://github.com/KanuX-14/HardSurvivalStrategie/blob/master/.media/media/improvised_pickaxe.gif)
 ### Iron Axe ###
 ### Iron Hoe ###
 ### Iron Pickaxe ###
@@ -114,6 +123,7 @@
 ### Motor ###
 ### Rope ###
 ### Saw ###
+![](https://github.com/KanuX-14/HardSurvivalStrategie/blob/master/.media/media/saw.gif)
 ### Sapphire ###
 ### Sapphire Axe ###
 ### Sapphire Hoe ###
@@ -122,7 +132,9 @@
 ### Sapphire Shovel ###
 ### Sapphire Sword ###
 ### Spear ###
+![](https://github.com/KanuX-14/HardSurvivalStrategie/blob/master/.media/media/spear.gif)
 ### Spoon ###
+![](https://github.com/KanuX-14/HardSurvivalStrategie/blob/master/.media/media/spoon.gif)
 ### Twine ###
 ### Wooden Helmet ###
 ### Wooden Chestplate ###
